@@ -1,6 +1,6 @@
-#20260915215500000000
+#20260915231200000000
 
-unit module Lexicographic::Quartet::_20260915215500000000;
+unit module Lexicographic::Quartet::_20260915231200000000;
 
 our %handlers =
     '1111' => -> $/ { warn "FOUND (1111) PARSER"; dd "$<first> is a grammar that defines the Bell(4)-2 actions, like this one"; },
@@ -11,7 +11,7 @@ our %handlers =
     '1212' => -> $/ { note "FOUND (1212) WHERE"; dd "$<second> is a set of places" },
     '1221' => -> $/ { note "FOUND (1221) WHY"; dd "$<third> is a set of tasks" },
     '1222' => -> $/ { note "FOUND (1222) HOW"; dd "$<third> is a set of softwares" },
-    '1123' => -> $/ { note "FOUND (1123) BRANCH"; dd "$<third> is a branch of <$fourth> as of timestamp $<first>",
+    '1123' => -> $/ { note "FOUND (1123) BRANCH"; dd "$<third> is a branch of $<fourth> as of timestamp $<first>" },
     '1213' => -> $/ { note "FOUND (1213) ALIASED"; dd "$<second> is an alias of $<fourth> as of timestamp $<first>" },
     '1223' => -> $/ { note "FOUND (1223) FACET"; dd "$<first> is an index of $<third>; (fully qualifying $<third> as a subset of $<fourth> genus for disambiguation)" },
     '1231' => -> $/ { note "FOUND (1231) YET-TBD"; dd "Trait $<third> of subject $<second> is unknown as of timestamp $<first>" },
