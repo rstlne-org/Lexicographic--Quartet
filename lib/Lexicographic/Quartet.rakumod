@@ -1,9 +1,9 @@
-#202608291357
+#202609201529
 
 unit module Lexicographic::Quartet;
 
 our $default-syntax is export =
-    'Lexicographic::Quartet::_20260907115100000000';
+    'Lexicographic::Quartet::_20260920202200000000';
 
 grammar comma-delimited-quads is export {
     token TOP { [<delimited-quad> \v*]* }
