@@ -1,14 +1,14 @@
-#202609201529
+#202612010629
 
 unit module Lexicographic::Quartet;
 
 our $default-syntax is export =
-    'Lexicographic::Quartet::_20260920202200000000';
+    'Lexicographic::Quartet::_20261201062800000000';
 
 grammar comma-delimited-quads is export {
     token TOP { [<delimited-quad> \v*]* }
     token delimited-quad { <first=.a-stamp> ',' <second=.not-a-comma> ',' <third=.not-a-comma> ',' <fourth=.the-rest> }
-    token a-stamp { $<stamp>=(\d ** 20) [ '_' $<origin>=(\d ** 20) ]? }
+    token a-stamp { $<stamp>=(\d ** 4..255) }
     token not-a-comma { <-[,]>+ }
     token the-rest { <-[\v]>+ }
 }
